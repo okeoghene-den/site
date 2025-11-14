@@ -1,4 +1,5 @@
 <template>
+  <!-- <img src="../assets/meat pie.webp" alt="" srcset=""> -->
   <div class="product-card">
     <img :src="product.image" :alt="product.name" class="product-image" />
     <h3>{{ product.name }}</h3>

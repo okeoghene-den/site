@@ -2,7 +2,7 @@
   <div class="home">
     <h1>Welcome to Our Bakery!</h1>
     <p>Freshly baked goods, made with love, just for you.</p>
-    <img src="https://via.placeholder.com/800x300.png?text=Welcome+to+our+Bakery" alt="Bakery storefront" class="hero-image">
+    <img src="/assets/Capture1.PNG" alt="Bakery storefront" class="hero-image">
 
     <div class="call-to-action">
       <h2>See What's Baking</h2>
